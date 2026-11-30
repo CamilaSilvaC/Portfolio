@@ -30,10 +30,9 @@ h2.n{font:500 clamp(24px,3vw,36px) var(--serif);color:var(--pink)}
 .nm{text-align:center;font:700 15px var(--sans);margin-top:12px}.rl{text-align:center;font-size:11px;opacity:.7;margin-top:2px}
 .bar{height:34px;margin-top:12px;background:repeating-linear-gradient(90deg,#b3365a 0 2px,transparent 2px 4px,#b3365a 4px 5px,transparent 5px 9px,#b3365a 9px 12px,transparent 12px 14px);opacity:.85}
 .back h3{font:italic 600 30px var(--serif);color:var(--pink);margin-top:14px}.back dl{margin-top:14px;font-size:12px;line-height:1.5}.back dt{opacity:.6;letter-spacing:.14em;font-size:9px;margin-top:10px}.back dd{margin:0}
-.hint{position:absolute;bottom:-4px;left:0;right:0;text-align:center;font-size:12px;opacity:.55}
 section{padding:8vh 0 4vh}
 .head{padding:0 6vw;display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.head h2{font:italic 600 clamp(48px,7vw,96px)/1 var(--serif)}.head p{max-width:380px;font-size:14px;opacity:.75;line-height:1.6}
+.head h2{font:italic 600 clamp(48px,7vw,96px)/1 var(--serif)}
 .ctrl{display:flex;gap:10px;align-items:center}.ctrl button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--cream);background:none;color:var(--cream);font-size:20px;cursor:pointer;transition:.2s}.ctrl button:hover{background:var(--pink);color:var(--ink);border-color:var(--pink)}
 #track{display:flex;gap:2vw;overflow-x:auto;scroll-snap-type:x mandatory;padding:60px calc(50vw - 150px) 40px;scrollbar-width:none;perspective:1100px;cursor:grab}
 #track::-webkit-scrollbar{display:none}

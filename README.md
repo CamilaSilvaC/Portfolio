@@ -1,40 +1,28 @@
 # Portfólio · Camila Silva Cavalcante
 
-Site de portfólio em HTML, CSS e JavaScript puros, sem dependências nem etapa de build.
+Portfólio de Camila Silva Cavalcante, estudante de Engenharia de Software na UnB, com foco em desenvolvimento web, arquitetura de software, dados e IA.
 
-- **Crachá interativo** com física de pêndulo: arraste para balançar, clique para virar.
-- **Projetos em pastas**: arraste, use as setas ou o teclado; passe o mouse para destacar e clique para abrir os detalhes.
+**Acesse o site:** https://camilasilvac.github.io/Portfolio/
+
+## Sobre o site
+
+- **Crachá interativo:** a página inicial traz um crachá pendurado num cordão. Dá para arrastá-lo e vê-lo balançar com física de pêndulo, e um clique o vira para mostrar a ficha.
+- **Projetos em pastas:** cada projeto é uma pasta. A navegação funciona por arraste, setas ou teclado, a pasta em foco ganha destaque, e o clique abre uma página com a descrição, as tecnologias e os links do projeto.
+
+## Destaques técnicos
+
+- Feito com HTML, CSS e JavaScript puros, sem frameworks, bibliotecas ou etapa de build.
+- Física do crachá simulada em JavaScript, com dois pêndulos acoplados (cordão e cartão) e animação por `requestAnimationFrame`.
+- Carrossel de pastas com inclinação em 3D calculada a partir da posição de cada pasta durante a rolagem.
+- Navegação por teclado, rótulos de acessibilidade e respeito à preferência de movimento reduzido do sistema.
+- Layout responsivo e imagens em WebP.
 
 ## Estrutura
 
 ```
-index.html        página principal (texto de apresentação, seções)
+index.html        página principal
 css/style.css     estilos
-js/data.js        projetos, foto e imagens das pastas  <- edite aqui
-js/main.js        carrossel de pastas, modal e física do crachá
-assets/foto.jpg   foto do crachá
-assets/pastas/    imagens das pastas
+js/data.js        dados dos projetos
+js/main.js        carrossel de pastas, janela de detalhes e física do crachá
+assets/           foto e imagens das pastas
 ```
-
-## Rodar localmente
-
-Abra o `index.html` no navegador. Se preferir um servidor local:
-
-```bash
-python3 -m http.server 8000
-# http://localhost:8000
-```
-
-## Publicar no GitHub Pages
-
-1. Crie um repositório e envie estes arquivos para a branch `main`.
-2. Em **Settings > Pages**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`.
-3. O site fica em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
-
-## Como editar
-
-- **Projetos:** em `js/data.js`, cada item de `P` tem título (`t`), frase de destaque (`s`), parágrafos (`d`), pontos fortes (`h`), atuação (`r`, opcional), tecnologias (`g`) e links (`l`). Em `l`, use `"usuario/repositorio"` ou uma URL completa.
-- **Ordem:** a ordem dos itens de `P` é a ordem das pastas.
-- **Imagem da pasta:** o campo `m` escolhe a imagem em `IMGS`.
-- **Foto:** troque `assets/foto.jpg` (proporção parecida com 150x170).
-- **Texto de apresentação e contato:** em `index.html`. Para incluir LinkedIn e e-mail, adicione dois botões no rodapé (`<footer id="contato">`).
